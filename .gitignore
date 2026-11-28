@@ -1,0 +1,9 @@
+# secrets and local state
+.env
+.env.*
+devices.json
+nexus.config.json
+.wrangler/
+.DS_Store
+.venv/
+__pycache__/

@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-24T04:41:51+00:00",
+  "title": "Design System: nexus-lab",
+  "extensions": {
+    "colorMeta": {
+      "live": {
+        "role": "primary",
+        "displayName": "Live Lamp",
+        "canonical": "#f3a35c",
+        "tonalRamp": [
+          "#1c0300",
+          "#401800",
+          "#673200",
+          "#904e00",
+          "#b56f2c",
+          "#d39662",
+          "#f1bd93",
+          "#ffe6c4"
+        ],
+        "note": "Runtime value: app.js sets --live on :root from the bulb's getPilot colour; #f3a35c is the default (warm amber) and #3a3f47 when the bulb is off."
+      },
+      "live-text": {
+        "role": "primary",
+        "displayName": "Live Lamp, Legible",
+        "canonical": "#f3a35c",
+        "tonalRamp": [
+          "#1c0300",
+          "#401800",
+          "#673200",
+          "#904e00",
+          "#b56f2c",
+          "#d39662",
+          "#f1bd93",
+          "#ffe6c4"
+        ],
+        "note": "Runtime value: --live lifted toward white in 12% steps until 4.5:1 on #0c0e11; #8a8478 when the bulb is off."
+      },
+      "night-ground": {
+        "role": "neutral",
+        "displayName": "Night Ground",
+        "canonical": "#08090b",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#414244",
+          "#606164",
+          "#818285",
+          "#a4a5a7",
+          "#c8c9cb",
+          "#edeef0"
+        ]
+      },
+      "pane": {
+        "role": "neutral",
+        "displayName": "Control Pane",
+        "canonical": "#0c0e11",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808286",
+          "#a3a5a9",
+          "#c7c9cc",
+          "#edeef1"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "canonical": "#1f232a",
+        "tonalRamp": [
+          "#090b0e",
+          "#23252a",
+          "#3f4248",
+          "#5d6169",
+          "#7e838b",
+          "#a1a5ac",
+          "#c6c9cf",
+          "#eceff3"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Bone Ink",
+        "canonical": "#c8c2b4",
+        "tonalRamp": [
+          "#0d0b07",
+          "#28251e",
+          "#464239",
+          "#666155",
+          "#878276",
+          "#a9a59a",
+          "#cdc9c0",
+          "#f1eee7"
+        ]
+      },
+      "dim": {
+        "role": "neutral",
+        "displayName": "Warm Dim",
+        "canonical": "#8a8478",
+        "tonalRamp": [
+          "#0d0b07",
+          "#28251e",
+          "#464139",
+          "#666156",
+          "#878277",
+          "#a9a49b",
+          "#cdc9c0",
+          "#f1eee8"
+        ]
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Warm Faint",
+        "canonical": "#847e73",
+        "tonalRamp": [
+          "#0d0b07",
+          "#28251f",
+          "#46413a",
+          "#666157",
+          "#878277",
+          "#a9a49b",
+          "#cdc9c1",
+          "#f1eee8"
+        ]
+      },
+      "log-ink": {
+        "role": "neutral",
+        "displayName": "Log Ink",
+        "canonical": "#9b958a",
+        "tonalRamp": [
+          "#0d0b07",
+          "#28251f",
+          "#46413a",
+          "#666157",
+          "#878278",
+          "#a9a49c",
+          "#cdc9c1",
+          "#f1eee8"
+        ]
+      },
+      "hair": {
+        "role": "neutral",
+        "displayName": "Steel Hair",
+        "canonical": "#4a4f57",
+        "tonalRamp": [
+          "#090b0e",
+          "#22252a",
+          "#3e4248",
+          "#5d6269",
+          "#7e838b",
+          "#a1a5ac",
+          "#c6c9cf",
+          "#eceff3"
+        ]
+      },
+      "off": {
+        "role": "neutral",
+        "displayName": "Off Slate",
+        "canonical": "#3a3f47",
+        "tonalRamp": [
+          "#090b0e",
+          "#22252a",
+          "#3e4249",
+          "#5d626a",
+          "#7d838b",
+          "#a1a5ad",
+          "#c5c9d0",
+          "#ebeff4"
+        ]
+      },
+      "track": {
+        "role": "neutral",
+        "displayName": "Track",
+        "canonical": "#1b1f25",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232529",
+          "#3f4248",
+          "#5d6268",
+          "#7e838a",
+          "#a1a5ac",
+          "#c6c9cf",
+          "#eceff3"
+        ]
+      },
+      "room-hairline": {
+        "role": "neutral",
+        "displayName": "Room Hairline",
+        "canonical": "#3a3d44",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232529",
+          "#404247",
+          "#5e6168",
+          "#7f828a",
+          "#a2a5ab",
+          "#c7c9cf",
+          "#eceef3"
+        ]
+      },
+      "ok": {
+        "role": "status",
+        "displayName": "Signal Green",
+        "canonical": "#9cc59a",
+        "tonalRamp": [
+          "#030f03",
+          "#162b16",
+          "#2e4a2e",
+          "#496c48",
+          "#698d68",
+          "#90af8e",
+          "#b8d2b6",
+          "#e1f5df"
+        ]
+      },
+      "err": {
+        "role": "status",
+        "displayName": "Fault Red",
+        "canonical": "#ef6f61",
+        "tonalRamp": [
+          "#230000",
+          "#4b0404",
+          "#771c17",
+          "#a5352c",
+          "#cc594d",
+          "#e98578",
+          "#ffb0a4",
+          "#ffdbd1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "title": {
+        "displayName": "Wordmark",
+        "purpose": "The nexus-lab name in the top bar only."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Rows, labels, readouts, log, prompt; tabular numerals."
+      },
+      "label": {
+        "displayName": "Section Label",
+        "purpose": "Uppercase tracked pane section headers."
+      },
+      "annotation": {
+        "displayName": "Annotation",
+        "purpose": "Scene tags, legend, status line, footnotes; 11px scene tags when the scene is narrow."
+      }
+    },
+    "fonts": [
+      {
+        "family": "JB Mono",
+        "source": "web/fonts/jbmono-var.woff2",
+        "note": "JetBrains Mono variable, self-hosted, weights 100-800, font-display swap"
+      }
+    ],
+    "shadows": [
+      {
+        "name": "live-halo",
+        "value": "0 0 0 3px color-mix(in srgb, var(--live) 22%, transparent)",
+        "purpose": "Halo around the live status dot, only while the lamp is on."
+      },
+      {
+        "name": "swatch-selected",
+        "value": "0 0 0 2px var(--bg), 0 0 0 3px var(--ink)",
+        "purpose": "Ring on the selected colour swatch."
+      }
+    ],
+    "focus": [
+      {
+        "name": "focus-ring",
+        "value": "outline: 1px solid var(--live-text); outline-offset: 3px; border-radius: 2px",
+        "purpose": "Every focusable element; takes the legible live colour."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "House ease for every UI transition."
+      },
+      {
+        "name": "swatch-hover",
+        "value": "180ms",
+        "purpose": "Swatch scale to 1.12."
+      },
+      {
+        "name": "key-hover",
+        "value": "200ms",
+        "purpose": "Top-bar key colour."
+      },
+      {
+        "name": "switch",
+        "value": "220ms",
+        "purpose": "Switch thumb slide and track fill."
+      },
+      {
+        "name": "state",
+        "value": "250ms",
+        "purpose": "Live dot colour and halo, log line entry (fade + 3px rise), lights-out dimming."
+      },
+      {
+        "name": "busy-pulse",
+        "value": "1s infinite, opacity to 0.55",
+        "purpose": "Switch track while a power write is in flight."
+      },
+      {
+        "name": "packet",
+        "value": "520ms ease-out cubic",
+        "purpose": "Four-bead packet trail along the Mac-to-bulb arc in the room."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all animation and transitions off",
+        "purpose": "prefers-reduced-motion: reduce; packets complete instantly."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "900px",
+        "note": "max-width: scene becomes a 38vh band above the controls; section keys and legend hide"
+      }
+    ],
+    "scene": {
+      "engine": "three.js r170 (web/vendor/three.module.min.js)",
+      "background": "#08090b",
+      "fog": "#08090b, 11 to 20",
+      "edges": "EdgesGeometry LineBasicMaterial #3a3d44 at 0.7 opacity on every solid mesh",
+      "materials": "MeshStandardMaterial, roughness 0.92, metalness 0, dark warm browns and greys",
+      "lights": "hemisphere #3a4a6a/#0a0a0a, cool moon directional #6a7ea6, lamp point light in the live colour, faint Mac screen glow #7d93b8",
+      "ghost": "MeshBasicMaterial wireframe #4a4f57 at 0.55 opacity for devices without an adapter",
+      "packets": "out beads default #c8c2b4, reply beads #9cc59a"
+    },
+    "lightsOut": {
+      "selector": "body:not(.is-on)",
+      "value": "swatches and kelvin track opacity 0.4, saturate(0.55) unless hovered or focused; --live = #3a3f47; --live-text = #8a8478; halo removed"
+    }
+  },
+  "components": [
+    {
+      "name": "Power Switch",
+      "kind": "custom",
+      "refersTo": "switch-track",
+      "description": "Native checkbox with role=switch; track fills with the bulb's live colour when on.",
+      "html": "<label class=\"ds-switch\"><input type=\"checkbox\" role=\"switch\" checked aria-label=\"Power\"><span class=\"ds-track\"><span class=\"ds-thumb\"></span></span></label>",
+      "css": ".ds-switch{position:relative;display:inline-block;width:52px;height:44px;cursor:pointer}.ds-switch input{position:absolute;inset:0;opacity:0;margin:0;cursor:inherit}.ds-track{position:absolute;left:0;top:8px;width:52px;height:28px;border-radius:14px;background:#1b1f25;transition:background-color .22s cubic-bezier(.16,1,.3,1)}.ds-thumb{position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#4a4f57;transition:transform .22s cubic-bezier(.16,1,.3,1),background-color .22s cubic-bezier(.16,1,.3,1)}.ds-switch input:checked+.ds-track{background:var(--live,#f3a35c)}.ds-switch input:checked+.ds-track .ds-thumb{transform:translateX(24px);background:#08090b}.ds-switch input:focus-visible+.ds-track{outline:1px solid var(--live-text,#f3a35c);outline-offset:3px}"
+    },
+    {
+      "name": "Device Row",
+      "kind": "custom",
+      "refersTo": "device-row",
+      "description": "A device as a table line: dot, name with dim protocol and IP, tabular RSSI.",
+      "html": "<div class=\"ds-dev\"><span class=\"ds-dot\"></span><span>eternal <span class=\"ds-dim\">wiz · .190</span></span><span class=\"ds-dim\">-84 dBm</span></div><div class=\"ds-dev ds-off\"><span class=\"ds-dot ds-dot-off\"></span><span>netgear-ext <span class=\"ds-dim\">no adapter</span></span><span class=\"ds-dim\">—</span></div>",
+      "css": ".ds-dev{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:48px;padding:0 20px;background:#0c0e11;color:#c8c2b4;font-family: \"JB Mono\", ui-monospace, Menlo, monospace;font-size:13px;line-height:1.55;font-variant-numeric:tabular-nums}.ds-dim{color:#8a8478}.ds-dot{width:9px;height:9px;border-radius:50%;background:var(--live,#f3a35c);box-shadow:0 0 0 3px color-mix(in srgb,var(--live,#f3a35c) 22%,transparent)}.ds-dot-off{background:#3a3f47;box-shadow:none}.ds-off,.ds-off .ds-dim{color:#847e73}"
+    },
+    {
+      "name": "Brightness Range",
+      "kind": "input",
+      "refersTo": "range-track",
+      "description": "Range filled with the live colour to its value; Bone Ink thumb with a ground ring.",
+      "html": "<label class=\"ds-ctl\"><span>brightness</span><input type=\"range\" class=\"ds-range\" min=\"10\" max=\"100\" value=\"70\" style=\"--fill:66%\"><output>70%</output></label>",
+      "css": ".ds-ctl{display:grid;grid-template-columns:96px minmax(0,1fr) 64px;gap:14px;align-items:center;min-height:44px;padding:0 20px;background:#0c0e11;color:#c8c2b4;font-family: \"JB Mono\", ui-monospace, Menlo, monospace;font-size:13px;font-variant-numeric:tabular-nums}.ds-ctl output{text-align:right}.ds-range{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer}.ds-range::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--live,#f3a35c) var(--fill,100%),#1b1f25 var(--fill,100%))}.ds-range::-moz-range-track{height:6px;border-radius:3px;background:#1b1f25}.ds-range::-moz-range-progress{height:6px;border-radius:3px;background:var(--live,#f3a35c)}.ds-range::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-6px;border-radius:50%;background:#c8c2b4;border:3px solid #08090b}.ds-range::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#c8c2b4;border:3px solid #08090b}.ds-range:focus-visible{outline:1px solid var(--live-text,#f3a35c);outline-offset:3px;border-radius:2px}"
+    },
+    {
+      "name": "Colour Swatches",
+      "kind": "chip",
+      "refersTo": "colour-swatch",
+      "description": "28px circles with a 44px hit area; selected shows a ground gap and Bone Ink ring.",
+      "html": "<div class=\"ds-sws\"><button class=\"ds-sw\" style=\"--c:#ff7828\" aria-pressed=\"true\" aria-label=\"Amber\"></button><button class=\"ds-sw\" style=\"--c:#ff1e14\" aria-pressed=\"false\" aria-label=\"Red\"></button><button class=\"ds-sw\" style=\"--c:#7828ff\" aria-pressed=\"false\" aria-label=\"Violet\"></button><button class=\"ds-sw ds-pick\" aria-label=\"Custom colour\"></button></div>",
+      "css": ".ds-sws{display:flex;gap:8px;padding:12px 20px;background:#0c0e11}.ds-sw{position:relative;width:28px;height:28px;border-radius:50%;border:0;cursor:pointer;background:var(--c);transition:transform .18s cubic-bezier(.16,1,.3,1)}.ds-sw::before{content:\"\";position:absolute;inset:-8px}.ds-sw:hover{transform:scale(1.12)}.ds-sw:focus-visible{outline:1px solid var(--live-text,#f3a35c);outline-offset:3px}.ds-sw[aria-pressed=true]{box-shadow:0 0 0 2px #08090b,0 0 0 3px #c8c2b4}.ds-pick{background:conic-gradient(#ff1e14,#ffb000,#00c878,#1e5aff,#ff008c,#ff1e14)}"
+    },
+    {
+      "name": "Terminal Log and Prompt",
+      "kind": "input",
+      "refersTo": "terminal-prompt",
+      "description": "Role-coloured log lines over a full-bleed prompt with a live-coloured caret.",
+      "html": "<div class=\"ds-term\"><div class=\"ds-out\"><div class=\"ds-c\">$ eternal off</div><div class=\"ds-ok\">→ setPilot {\"state\":false}  ok 22ms</div><div class=\"ds-raw\">{\"state\":false, \"dimming\":100}</div></div><form class=\"ds-in\"><label class=\"ds-prompt\" for=\"ds-cmd\">nexus@bedroom $</label><input id=\"ds-cmd\" placeholder=\"eternal off\"></form></div>",
+      "css": ".ds-term{background:#0c0e11;font-family: \"JB Mono\", ui-monospace, Menlo, monospace;font-size:13px;line-height:1.55}.ds-out{padding:12px 20px;color:#9b958a;white-space:pre-wrap;word-break:break-word}.ds-c{color:#c8c2b4}.ds-ok{color:#9cc59a}.ds-raw{color:#8a8478}.ds-in{display:flex;gap:10px;align-items:center;border-top:1px solid #1f232a;padding:0 20px;min-height:48px}.ds-prompt{color:var(--live-text,#f3a35c);white-space:nowrap}.ds-in input{flex:1;min-width:0;height:44px;background:transparent;border:0;outline:0;color:#c8c2b4;font:inherit;caret-color:var(--live-text,#f3a35c)}.ds-in input::placeholder{color:#847e73}"
+    },
+    {
+      "name": "Section Header",
+      "kind": "custom",
+      "refersTo": "section-header",
+      "description": "Uppercase tracked pane heading with a lowercase meta note on the right.",
+      "html": "<h2 class=\"ds-h\"><span>eternal</span><span class=\"ds-meta\">signed · hmac</span></h2>",
+      "css": ".ds-h{display:flex;justify-content:space-between;gap:12px;margin:0;padding:16px 20px 10px;background:#0c0e11;border-bottom:1px solid #1f232a;font-family: \"JB Mono\", ui-monospace, Menlo, monospace;font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#8a8478}.ds-meta{letter-spacing:.04em;text-transform:none}"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "live-chip",
+      "description": "Wordmark, bracketed section keys, and the live state chip.",
+      "html": "<header class=\"ds-top\"><span><b>nexus-lab</b><span class=\"ds-dim\"> · bedroom</span></span><nav class=\"ds-keys\"><a href=\"#\"><kbd>1</kbd> room</a><a href=\"#\"><kbd>2</kbd> devices</a><a href=\"#\"><kbd>3</kbd> log</a></nav><span class=\"ds-chip\"><span class=\"ds-dot\"></span>eternal · relax · 100%</span></header>",
+      "css": ".ds-top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;height:44px;padding:0 20px;background:#08090b;border-bottom:1px solid #1f232a;color:#c8c2b4;font-family: \"JB Mono\", ui-monospace, Menlo, monospace;font-size:13px}.ds-top b{font-weight:700}.ds-dim{color:#8a8478}.ds-keys{display:flex;gap:22px}.ds-keys a{color:#8a8478;text-decoration:none;transition:color .2s cubic-bezier(.16,1,.3,1)}.ds-keys a:hover{color:#c8c2b4}.ds-keys a:focus-visible{outline:1px solid var(--live-text,#f3a35c);outline-offset:3px;border-radius:2px}.ds-keys kbd{font:inherit;color:#847e73;margin-right:2px}.ds-keys kbd::before{content:\"[\"}.ds-keys kbd::after{content:\"]\"}.ds-chip{justify-self:end;display:inline-flex;align-items:center;gap:8px;color:var(--live-text,#f3a35c);white-space:nowrap}.ds-dot{width:9px;height:9px;border-radius:50%;background:var(--live,#f3a35c);box-shadow:0 0 0 3px color-mix(in srgb,var(--live,#f3a35c) 22%,transparent)}"
+    },
+    {
+      "name": "Status Line",
+      "kind": "custom",
+      "refersTo": "status-line",
+      "description": "Bottom line of plain facts in Warm Dim; errors in Fault Red.",
+      "html": "<footer class=\"ds-status\"><span>lan 192.168.254.0/24</span><span>last reply 3s ago</span><span>22 ms</span><span class=\"ds-err\">write failed</span></footer>",
+      "css": ".ds-status{display:flex;gap:26px;align-items:center;height:30px;padding:0 20px;background:#08090b;border-top:1px solid #1f232a;color:#8a8478;font-family: \"JB Mono\", ui-monospace, Menlo, monospace;font-size:12px;white-space:nowrap;overflow:hidden;font-variant-numeric:tabular-nums}.ds-err{color:#ef6f61}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lights-Out Terminal",
+    "overview": "nexus-lab is a terminal in a dark bedroom, lit only by the lamp. The page is near-black, a single monospace face at terminal density, hairline-ruled panes, and one three.js room that mirrors the real bulb. The only colour the interface owns is the bulb's own: whatever the lamp is emitting right now becomes the accent, and when the lamp is off the accent goes out with it. Everything else is warm night-safe grey on black, so a phone opened in bed does not glare.\n\nThe density is a console's, not a dashboard's. Information arrives as rows, readouts and log lines, not tiles or cards. Protocol truth (IPs, RSSI in dBm, signed/unsigned writes, raw `getPilot` JSON) is shown as plain text in the same face as everything else, because for this owner the wire is the content. Placeholder and unconnected devices are drawn desaturated and labelled as such, never decorated into looking live.\n\nThe layout is a fixed frame: a 44px top bar, a scene that fills the remaining width, a 520px control pane, and a 30px status line. Below 900px the scene becomes a 38vh band above the controls.",
+    "keyCharacteristics": [
+      "One accent, and it is data: `--live` is the bulb's real colour, rewritten by app.js on every state change.",
+      "One face (JetBrains Mono variable, self-hosted as \"JB Mono\"), tabular numerals everywhere.",
+      "Flat panes separated by 1px hairlines; no shadows, no cards.",
+      "A low-poly three.js room with hairline edges, lit by the lamp itself.",
+      "Standard controls (checkbox switch, range, buttons) dressed in mono, each with a 44px touch target.",
+      "The off state dims the room and desaturates the colour controls."
+    ],
+    "rules": [
+      {
+        "name": "The Borrowed Light Rule",
+        "body": "The interface has no brand accent of its own. The only chromatic UI colour is `--live`, and its value comes from the device. Never hard-code an accent hex into a component; reference `--live` for fills and `--live-text` for text and outlines.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lift-Don't-Swap Rule",
+        "body": "When the live colour is too dark to read as text, lift the same hue toward white until it reaches 4.5:1 on the pane; never substitute a different colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lights-Out Rule",
+        "body": "When the lamp is off, the accent goes to Off Slate, the halo is removed, and the colour swatches and white-temperature track drop to 40% opacity at 55% saturation until hovered or focused. Nothing bright stays lit in a dark room.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Face Rule",
+        "body": "Every glyph on the page is JB Mono. Hierarchy is built from weight (400/500/700), uppercase tracking on section headers, and the ink, dim and faint greys. No second family and no display size.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Numerals are always tabular (`font-variant-numeric: tabular-nums` on the body), so readouts like `100%`, `2700K` and `-84 dBm` do not jitter as they update.",
+        "section": "typography"
+      },
+      {
+        "name": "The Bracketed Key Rule",
+        "body": "Navigation is drawn as keyboard keys: the number is a `<kbd>` with literal `[` `]` brackets in Warm Faint, followed by the section name.",
+        "section": "typography"
+      },
+      {
+        "name": "The 44px Rule",
+        "body": "Every interactive target is at least 44px in its touch dimension. When the visible control is smaller (28px swatches, a 28px switch track), an invisible hit area pads it out.",
+        "section": "layout"
+      },
+      {
+        "name": "The Lamp Is the Light Rule",
+        "body": "The room is lit by the bulb. Lamp colour and intensity follow the real device state, eased over time, and the room goes dark when the bulb is off. No decorative lighting tracks anything else.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Flat Pane Rule",
+        "body": "No shadows in the 2D interface. Separation is a 1px rule or a one-step tonal change, never elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** take every accent from `--live` (fills) and `--live-text` (text, outlines, caret), and let app.js own their values.",
+      "**Do** lift a dark live colour toward white until it reaches 4.5:1 on the pane, rather than swapping it for another colour.",
+      "**Do** dim and desaturate bright controls when the lamp is off (opacity 0.4, saturate 0.55) and bring them back on hover or focus.",
+      "**Do** separate regions with 1px Hairline Rule lines and a single tonal step (ground to pane).",
+      "**Do** keep every interactive target at least 44px, padding small visible controls with an invisible hit area.",
+      "**Do** show protocol truth (IPs, dBm, signing, raw JSON) in the same mono body text as everything else, with tabular numerals.",
+      "**Do** draw devices without an adapter in Warm Faint, Off Slate and Steel Hair wireframe, and label them \"no adapter\", \"snapshot\" or \"not live yet\".",
+      "**Do** use the house ease `cubic-bezier(.16, 1, .3, 1)` at 180 to 250ms for UI state, and drop all animation under `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "**Don't** introduce a fixed brand accent or a second chromatic UI colour; Signal Green and Fault Red are for status only.",
+      "**Don't** build smart-home tiles or cards; devices are rows, controls are rows, the log is a terminal.",
+      "**Don't** add a second typeface or a display size; hierarchy is weight, case and grey.",
+      "**Don't** add drop shadows to panes or controls; the only rings are the live-dot halo and the selected-swatch ring.",
+      "**Don't** use Steel Hair for text.",
+      "**Don't** light the room with anything that does not follow the real lamp."
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08090b">
+<title>nexus-lab · bedroom</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5' fill='%23f3a35c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <span class="brand"><b>nexus-lab</b><span class="dim room-name"> · bedroom</span></span>
+  <nav class="keys" aria-label="Sections">
+    <a href="#room"><kbd>1</kbd> room</a>
+    <a href="#devices"><kbd>2</kbd> devices</a>
+    <a href="#discover"><kbd>3</kbd> discover</a>
+    <a href="#log"><kbd>4</kbd> log</a>
+  </nav>
+  <span class="chip" id="chip"><span class="dot live-dot"></span><span id="chip-text">connecting…</span></span>
+</header>
+
+<main class="wrap">
+  <section class="scene" id="room" aria-label="Room view">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="tags" aria-hidden="true">
+      <span class="tag" data-anchor="mac">this mac <span class="dim" id="tag-host"></span></span>
+      <span class="tag live-text" data-anchor="bulb">eternal <span class="dim" id="tag-eternal"></span></span>
+      <span class="tag" data-anchor="garage">garage <span class="dim"><span id="tag-garage"></span><span class="wide"> · door state n/a</span></span></span>
+      <span class="tag ghost" data-anchor="ext">extender<span class="wide"> · no adapter</span></span>
+    </div>
+    <p class="legend">drag to orbit · the lamp mirrors the bulb's live state</p>
+  </section>
+
+  <aside class="side">
+    <section class="sec" id="devices" aria-labelledby="h-devices">
+      <h2 class="h" id="h-devices"><span>devices</span><span class="dim" id="dev-count">3</span></h2>
+      <div class="dev" id="dev-eternal">
+        <span class="dot live-dot"></span>
+        <span class="dev-name">eternal <span class="dim">wiz · <span id="eternal-ip">—</span></span></span>
+        <span class="dim num" id="eternal-rssi">—</span>
+        <label class="switch">
+          <input type="checkbox" id="power" role="switch" aria-label="Eternal power" disabled>
+          <span class="track"><span class="thumb"></span></span>
+        </label>
+      </div>
+      <div class="dev" id="dev-garage" title="Chamberlain B4310 · Security+ 3.0 · read-only: the opener exposes no local door state or control">
+        <span class="dot" id="garage-dot"></span>
+        <span class="dev-name">garage <span class="dim">myq · <span id="garage-ip">—</span></span></span>
+        <span class="dim num" id="garage-rssi">—</span>
+        <span class="badge" id="garage-door">door n/a</span>
+      </div>
+      <div class="dev off" aria-disabled="true" title="No adapter yet: the Netgear's local API is still unknown">
+        <span class="dot"></span>
+        <span class="dev-name">netgear-ext <span class="dim">no adapter</span></span>
+        <span class="dim num">—</span>
+        <label class="switch">
+          <input type="checkbox" role="switch" aria-label="Netgear extender (not connected)" disabled>
+          <span class="track"><span class="thumb"></span></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="h-eternal" id="controls">
+      <h2 class="h" id="h-eternal"><span>eternal</span><span class="dim" id="sec-mode">signed · hmac</span></h2>
+      <label class="ctl">
+        <span>brightness</span>
+        <input type="range" id="dim" min="10" max="100" step="1" value="100" disabled>
+        <output class="num" id="dim-out" for="dim">—</output>
+      </label>
+      <label class="ctl">
+        <span>white</span>
+        <input type="range" id="temp" class="kelvin" min="2200" max="6500" step="50" value="2700" disabled>
+        <output class="num" id="temp-out" for="temp">—</output>
+      </label>
+      <div class="ctl">
+        <span id="colour-label">colour</span>
+        <div class="swatches" role="group" aria-labelledby="colour-label">
+          <button class="sw" data-rgb="255,120,40" style="--c:#ff7828" aria-label="Amber" disabled></button>
+          <button class="sw" data-rgb="255,30,20" style="--c:#ff1e14" aria-label="Red" disabled></button>
+          <button class="sw" data-rgb="255,0,140" style="--c:#ff008c" aria-label="Magenta" disabled></button>
+          <button class="sw" data-rgb="120,40,255" style="--c:#7828ff" aria-label="Violet" disabled></button>
+          <button class="sw" data-rgb="30,90,255" style="--c:#1e5aff" aria-label="Blue" disabled></button>
+          <button class="sw" data-rgb="0,200,120" style="--c:#00c878" aria-label="Green" disabled></button>
+          <label class="sw pick" aria-label="Custom colour"><input type="color" id="custom" value="#ff7828" disabled></label>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec term" id="log" aria-labelledby="h-log">
+      <h2 class="h" id="h-log"><span>log</span><span class="dim">type <kbd>help</kbd></span></h2>
+      <div class="out" id="out" role="log" aria-live="polite"></div>
+      <form class="in" id="cmd-form" autocomplete="off">
+        <label for="cmd" class="prompt">nexus@bedroom $</label>
+        <input id="cmd" name="cmd" spellcheck="false" autocapitalize="off" placeholder="eternal off">
+      </form>
+    </section>
+
+    <section class="sec" id="discover" aria-labelledby="h-disc">
+      <h2 class="h" id="h-disc"><span>discovered</span><span class="dim">snapshot<span class="wide"> · not live yet</span></span></h2>
+      <ul class="disc">
+        <li><span class="n">MyQ-65D</span><span class="dim m">ble · name only · chamberlain?</span><span class="dim num r">−97 dBm</span></li>
+        <li><span class="n">unnamed</span><span class="dim m">ble · mfr 0x0006 · microsoft?</span><span class="dim num r">−73 dBm</span></li>
+        <li><span class="n">unnamed</span><span class="dim m">ble · mfr 0x0065 · svc fe78</span><span class="dim num r">−81 dBm</span></li>
+        <li><span class="n">IDW25</span><span class="dim m">ble · mfr 0x0356 · svc 0af0</span><span class="dim num r">−91 dBm</span></li>
+        <li><span class="n">netgear extender</span><span class="dim m">lan · expected, not yet seen</span><span class="dim num r">—</span></li>
+      </ul>
+      <p class="note dim">From one <code>scan.py</code> run · <code>data/ble-scan-2026-11-23.json</code> · “?” = guess</p>
+    </section>
+  </aside>
+</main>
+
+<footer class="status">
+  <span id="st-lan">lan —</span>
+  <span>adapters wiz · ble</span>
+  <span id="st-reply">last reply —</span>
+  <span id="st-lat">— ms</span>
+  <span id="st-sign">writes signed</span>
+</footer>
+</body>
+</html>

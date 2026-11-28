@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy to nexus.config.json (gitignored) and put your own devices' LAN addresses in it.",
+  "devices": {
+    "eternal": {"adapter": "wiz", "name": "Eternal", "room": "Bedroom", "ip": "192.168.1.50"},
+    "garage": {"adapter": "myq", "name": "Garage opener", "room": "Garage", "ip": "192.168.1.60",
+               "note": "Chamberlain myQ (Security+ 3.0): info page only, no local door state or control."},
+    "extender": {"adapter": null, "name": "Netgear extender", "room": "Network", "note": "No adapter yet."}
+  }
+}

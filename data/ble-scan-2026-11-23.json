@@ -1,0 +1,10 @@
+{
+  "source": "scan.py (bleak), 12 s passive scan from the Mac, 2026-11-23 ~22:10 local",
+  "note": "macOS hides BLE MAC addresses; ids are per-host CoreBluetooth UUIDs. Only devices with a name or non-Apple manufacturer/service data are kept here.",
+  "devices": [
+    {"id": "AEDF5EEF-5260-29B2-64B9-27ABF51E7A41", "name": "MyQ-65D", "rssi": -97, "mfr": {}, "services": []},
+    {"id": "3D397A45-E82F-B127-DAEB-E05F5D61C015", "name": null, "rssi": -73, "mfr": {"0x0006": "010920220bd1c702dcbed97c9694ed924d9db7a31ab7df38072ef1"}, "services": []},
+    {"id": "8A575F22-9071-5BF9-E28E-B99EF7BD36F5", "name": "IDW25", "rssi": -91, "mfr": {"0x0356": "f46f8c7a15c5020104010101"}, "services": ["00000af0-0000-1000-8000-00805f9b34fb"]},
+    {"id": "94459369-5109-FC39-D28A-AD129074A36E", "name": null, "rssi": -81, "mfr": {"0x0065": "01c905"}, "services": ["0000fe78-0000-1000-8000-00805f9b34fb"]}
+  ]
+}
